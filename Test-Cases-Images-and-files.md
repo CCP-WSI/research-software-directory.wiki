@@ -80,6 +80,9 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 
 ### Test Case 011
 There are no images in Test Case 11
+[ccp_f068a20019a.zip](https://github.com/CCP-WSI/research-software-directory/files/8992481/ccp_f068a20019a.zip)
+[ccp_f068b20028a.zip](https://github.com/CCP-WSI/research-software-directory/files/8992484/ccp_f068b20028a.zip)
+[ccp_f068c20030a.zip](https://github.com/CCP-WSI/research-software-directory/files/8992485/ccp_f068c20030a.zip)
 
 ### Test Case 012
 There isn't a Test Case 12.
