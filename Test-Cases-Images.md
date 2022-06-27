@@ -26,7 +26,26 @@ Due to complications with how images are added to the catalogue framework, a tem
 [Figure 7](https://user-images.githubusercontent.com/17456614/175946536-b334ccf4-3df2-48d8-bc32-ae4f28691592.png)
 [Figure 8](https://user-images.githubusercontent.com/17456614/175946604-23b3db1c-4173-4df0-af74-a96e548872a1.png)
 
+### Test Case 005
+Figures 1 - 5 & 7 -8 are the same as Test Case 004
+[Figure 6](https://user-images.githubusercontent.com/17456614/175947360-d69a6c3e-5ded-4b49-ae29-0f724ce68bda.png)
 
+### Test Case 006
+
+### Test Case 007
+
+### Test Case 008
+
+### Test Case 009
+
+### Test Case 010
+
+### Test Case 011
+
+### Test Case 012
+There isn't a Test Case 12.
+
+### Test Case 013
 
 
 
