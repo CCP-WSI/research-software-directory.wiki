@@ -58,6 +58,10 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 5](https://user-images.githubusercontent.com/17456614/175949994-c576bf89-28be-4727-9cf6-898a24cde7c7.png)
 
 ### Test Case 010
+[Figure 1](https://user-images.githubusercontent.com/17456614/175950139-0ad5df08-76ad-4ca0-afb7-5375c984c69a.png)
+[Figure 2](https://user-images.githubusercontent.com/17456614/175950237-bde64c36-667f-48f5-ac03-3fe638473466.png)
+
+
 
 ### Test Case 011
 
