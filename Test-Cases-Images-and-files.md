@@ -31,6 +31,11 @@ Due to complications with how images are added to the catalogue framework, a tem
 [Figure 6](https://user-images.githubusercontent.com/17456614/175946484-3ad3abde-d55a-4911-9fcd-caed770cb474.png)
 [Figure 7](https://user-images.githubusercontent.com/17456614/175946536-b334ccf4-3df2-48d8-bc32-ae4f28691592.png)
 [Figure 8](https://user-images.githubusercontent.com/17456614/175946604-23b3db1c-4173-4df0-af74-a96e548872a1.png)
+[1BT2.txt](https://github.com/CCP-WSI/research-software-directory/files/8992414/1BT2.txt)
+[2BT2.txt](https://github.com/CCP-WSI/research-software-directory/files/8992416/2BT2.txt)
+[3BT2.txt](https://github.com/CCP-WSI/research-software-directory/files/8992418/3BT2.txt)
+[template_BT2_submission.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992419/template_BT2_submission.xlsx)
+[varianceDensity.txt](https://github.com/CCP-WSI/research-software-directory/files/8992432/varianceDensity.txt)
 
 ### Test Case 005
 Figures 1 - 5 & 7 -8 are the same as Test Case 004
