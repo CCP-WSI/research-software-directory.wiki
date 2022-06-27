@@ -16,6 +16,11 @@ Due to complications with how images are added to the catalogue framework, a tem
 [Figure 5](https://user-images.githubusercontent.com/17456614/175945585-c327c75e-bf19-4fc0-86f4-9b09102463c0.png)
 [Figure 6](https://user-images.githubusercontent.com/17456614/175945651-5fea2c2d-93ed-4dc5-9313-4cb4b187b144.png)
 [11BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992324/11BT1.txt)
+[12BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992350/12BT1.txt)
+[13BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992353/13BT1.txt)
+[21BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992357/21BT1.txt)
+[22BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992358/22BT1.txt)
+[23BT1.txt](https://github.com/CCP-WSI/research-software-directory/files/8992359/23BT1.txt)
 
 ### Test Case 004
 [Figure 1](https://user-images.githubusercontent.com/17456614/175946159-f8ddc7a9-d2c3-4b6c-9f3d-3eb79775097c.png)
