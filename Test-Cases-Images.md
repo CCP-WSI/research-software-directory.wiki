@@ -44,6 +44,11 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 4](https://user-images.githubusercontent.com/17456614/175948427-270c5b52-2c83-41ad-a88c-27b7231d2029.png)
 
 ### Test Case 008
+[Figure 1](https://user-images.githubusercontent.com/17456614/175948559-dfe7accb-9bf1-4555-9aba-0b7a19dd6e36.png)
+[Figure 2](https://user-images.githubusercontent.com/17456614/175949382-ed1fe35b-2bb3-4a17-a1a3-fcdd64331e3f.png)
+[Figure 3](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
+[Figure 4](https://user-images.githubusercontent.com/17456614/175949563-0568d131-e821-46ff-a4f3-0a0d5525dd7c.png)
+[Figure 5](https://user-images.githubusercontent.com/17456614/175949605-6cb44794-752b-4f08-860d-e907a759a8d8.png)
 
 ### Test Case 009
 
