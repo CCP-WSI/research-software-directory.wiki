@@ -40,6 +40,12 @@ Due to complications with how images are added to the catalogue framework, a tem
 ### Test Case 005
 Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 6](https://user-images.githubusercontent.com/17456614/175947360-d69a6c3e-5ded-4b49-ae29-0f724ce68bda.png)
+[1BT3.txt](https://github.com/CCP-WSI/research-software-directory/files/8992534/1BT3.txt)
+[2BT3.txt](https://github.com/CCP-WSI/research-software-directory/files/8992535/2BT3.txt)
+[3BT3.txt](https://github.com/CCP-WSI/research-software-directory/files/8992536/3BT3.txt)
+[Call_Inv-2019-ISOPE-IHC-CCP-WSI-blindTest_short.pdf](https://github.com/CCP-WSI/research-software-directory/files/8992538/Call_Inv-2019-ISOPE-IHC-CCP-WSI-blindTest_short.pdf)
+[template_BT3_submission.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992539/template_BT3_submission.xlsx)
+[varianceDensity.txt](https://github.com/CCP-WSI/research-software-directory/files/8992540/varianceDensity.txt)
 
 ### Test Case 006
 [Figure 1](https://user-images.githubusercontent.com/17456614/175947854-eb4629df-1daf-4338-91cf-e1cffcfdbd21.png)
