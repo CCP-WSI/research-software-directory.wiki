@@ -91,17 +91,10 @@ There isn't a Test Case 12.
 [Figure 1](https://user-images.githubusercontent.com/17456614/175950429-1b30a482-4d8e-43a6-a646-d449f9ceadea.png)
 [Figure 2](https://user-images.githubusercontent.com/17456614/175950483-72f9fd5b-d8d5-4384-b4a1-310f8ff4cd80.png)
 [Figure 3](https://user-images.githubusercontent.com/17456614/175950543-144942ad-7b01-4ba8-a490-0a41b2081299.png)
-
-
-
-
-
-
-
-
-
-
-
+[1CS1_SEData.txt](https://github.com/CCP-WSI/research-software-directory/files/8992488/1CS1_SEData.txt)
+[2CS1_SEData.txt](https://github.com/CCP-WSI/research-software-directory/files/8992490/2CS1_SEData.txt)
+[3CS1_SEData.txt](https://github.com/CCP-WSI/research-software-directory/files/8992505/3CS1_SEData.txt)
+[amplitudeSpectrum_211209.txt](https://github.com/CCP-WSI/research-software-directory/files/8992513/amplitudeSpectrum_211209.txt)
 
 
 
