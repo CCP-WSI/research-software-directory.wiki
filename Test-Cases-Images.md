@@ -61,14 +61,19 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 1](https://user-images.githubusercontent.com/17456614/175950139-0ad5df08-76ad-4ca0-afb7-5375c984c69a.png)
 [Figure 2](https://user-images.githubusercontent.com/17456614/175950237-bde64c36-667f-48f5-ac03-3fe638473466.png)
 
-
-
 ### Test Case 011
+There are no images in Test Case 11
 
 ### Test Case 012
 There isn't a Test Case 12.
 
 ### Test Case 013
+[Figure 1](https://user-images.githubusercontent.com/17456614/175950429-1b30a482-4d8e-43a6-a646-d449f9ceadea.png)
+[Figure 2](https://user-images.githubusercontent.com/17456614/175950483-72f9fd5b-d8d5-4384-b4a1-310f8ff4cd80.png)
+[Figure 3](https://user-images.githubusercontent.com/17456614/175950543-144942ad-7b01-4ba8-a490-0a41b2081299.png)
+
+
+
 
 
 
