@@ -60,6 +60,12 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 3](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
 [Figure 4](https://user-images.githubusercontent.com/17456614/175949563-0568d131-e821-46ff-a4f3-0a0d5525dd7c.png)
 [Figure 5](https://user-images.githubusercontent.com/17456614/175949605-6cb44794-752b-4f08-860d-e907a759a8d8.png)
+[F1 & F3 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992466/F1.F3.-.incoming.wave.data.xlsx)
+[F1 & F3 - with cylinder in place.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992467/F1.F3.-.with.cylinder.in.place.xlsx)
+[F2 & F4 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992468/F2.F4.-.incoming.wave.data.xlsx)
+[F2 & F4 - with cylinder in place.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992469/F2.F4.-.with.cylinder.in.place.xlsx)
+[F5 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992470/F5.-.incoming.wave.data.xlsx)
+[F5 - with cylinder in place.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992471/F5.-.with.cylinder.in.place.xlsx)
 
 ### Test Case 009
 [Figure 1](https://user-images.githubusercontent.com/17456614/175949736-1ee03698-40bd-4c35-8c23-0f1821a132a3.png)
