@@ -16,6 +16,23 @@ Due to complications with how images are added to the catalogue framework, a tem
 [Figure 5](https://user-images.githubusercontent.com/17456614/175945585-c327c75e-bf19-4fc0-86f4-9b09102463c0.png)
 [Figure 6](https://user-images.githubusercontent.com/17456614/175945651-5fea2c2d-93ed-4dc5-9313-4cb4b187b144.png)
 
+### Test Case 004
+[Figure 1](https://user-images.githubusercontent.com/17456614/175946159-f8ddc7a9-d2c3-4b6c-9f3d-3eb79775097c.png)
+[Figure 2](https://user-images.githubusercontent.com/17456614/175946207-87894947-d2a6-48ea-8691-0a4a9ebbc237.png)
+[Figure 3](https://user-images.githubusercontent.com/17456614/175946265-78d1d164-fb56-44c4-9ac6-da49f0951151.png)
+[Figure 4](https://user-images.githubusercontent.com/17456614/175946345-5c5d5183-416e-4bf8-b179-e90df6096f3f.png)
+[Figure 5](https://user-images.githubusercontent.com/17456614/175946424-9f69d94e-2091-4425-ba5a-7a3672f53cb3.png)
+[Figure 6](https://user-images.githubusercontent.com/17456614/175946484-3ad3abde-d55a-4911-9fcd-caed770cb474.png)
+[Figure 7](https://user-images.githubusercontent.com/17456614/175946536-b334ccf4-3df2-48d8-bc32-ae4f28691592.png)
+[Figure 8](https://user-images.githubusercontent.com/17456614/175946604-23b3db1c-4173-4df0-af74-a96e548872a1.png)
+
+
+
+
+
+
+
+
 
 
 
