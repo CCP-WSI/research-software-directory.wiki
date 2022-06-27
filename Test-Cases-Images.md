@@ -31,6 +31,9 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [Figure 6](https://user-images.githubusercontent.com/17456614/175947360-d69a6c3e-5ded-4b49-ae29-0f724ce68bda.png)
 
 ### Test Case 006
+[Figure 1](https://user-images.githubusercontent.com/17456614/175947854-eb4629df-1daf-4338-91cf-e1cffcfdbd21.png)
+[Figure 2](https://user-images.githubusercontent.com/17456614/175947908-c95f42c1-b7f4-4c0c-913c-b4feb18f405d.png)
+[Figure 3](https://user-images.githubusercontent.com/17456614/175947972-be8a2fb6-0545-4fc9-bd08-3b25cd9e0153.png)
 
 ### Test Case 007
 
