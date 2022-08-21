@@ -62,6 +62,8 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 
 ### Test Case 008
 [Figure 1](https://user-images.githubusercontent.com/17456614/175948559-dfe7accb-9bf1-4555-9aba-0b7a19dd6e36.png)
+
+
 [CCP-WSI_Test_Case_008_Figure2a](https://user-images.githubusercontent.com/17456614/185802669-2292fe51-b5f2-4c1c-87cb-6647d996adfd.png)
 [CCP-WSI_Test_Case_008_Figure2b](https://user-images.githubusercontent.com/17456614/185802581-68c91302-bbd0-4fee-ad74-07588aeb3574.png)
 [CCP-WSI_Test_Case_008_Figure2c](https://user-images.githubusercontent.com/17456614/185802585-ddedff06-d64f-4e88-b851-9ebfdc741809.png)
@@ -72,9 +74,22 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [CCP-WSI_Test_Case_008_Figure2h](https://user-images.githubusercontent.com/17456614/185802596-bf91bf1d-832b-4891-8b62-c91a217d2786.png)
 [Figure 2i](https://user-images.githubusercontent.com/17456614/175949382-ed1fe35b-2bb3-4a17-a1a3-fcdd64331e3f.png)
 [CCP-WSI_Test_Case_008_Figure2j](https://user-images.githubusercontent.com/17456614/185802602-6e61d0d9-ca5a-49a9-9307-8847c30fa551.png)
+
+
 [Figure 3abc](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
-[Figure 4](https://user-images.githubusercontent.com/17456614/175949563-0568d131-e821-46ff-a4f3-0a0d5525dd7c.png)
-[Figure 5](https://user-images.githubusercontent.com/17456614/175949605-6cb44794-752b-4f08-860d-e907a759a8d8.png)
+[CCP-WSI_Test_Case_008_Figure3aWG9](https://user-images.githubusercontent.com/17456614/185803301-837ca6cb-5682-46b6-938a-47de48dbda87.png)
+[CCP-WSI_Test_Case_008_Figure3bWG9](https://user-images.githubusercontent.com/17456614/185803302-790dface-5d64-491a-9c7a-f84ed3d391b5.png)
+[CCP-WSI_Test_Case_008_Figure3cWG9](https://user-images.githubusercontent.com/17456614/185803303-fe7f8a25-53b7-42e0-a53f-a69112b64f04.png)
+
+
+[CCP-WSI_Test_Case_008_Figure4ab](https://user-images.githubusercontent.com/17456614/185803306-91e92779-6fbb-441b-affb-9f1d921f5085.png)
+[CCP-WSI_Test_Case_008_Figure4abcd](https://user-images.githubusercontent.com/17456614/185803322-7f8b6eaf-a122-4fe3-a919-73ef5bc84c34.png)
+[CCP-WSI_Test_Case_008_Figure4c](https://user-images.githubusercontent.com/17456614/185803312-6faade27-a269-4308-bb8d-4802da34aa76.png)
+[CCP-WSI_Test_Case_008_Figure4d](https://user-images.githubusercontent.com/17456614/185803341-3aa3f714-735d-4688-9386-8f8ebbe21ef2.png)
+
+[CCP-WSI_Test_Case_008_Figure5a](https://user-images.githubusercontent.com/17456614/185803359-5f32575b-b1ee-47dc-abfe-e9e846873db6.png)
+[CCP-WSI_Test_Case_008_Figure5b](https://user-images.githubusercontent.com/17456614/185803361-79489686-09ba-4f9d-84ec-9df463ff5c47.png)
+
 [F1 & F3 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992466/F1.F3.-.incoming.wave.data.xlsx)
 [F1 & F3 - with cylinder in place.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992467/F1.F3.-.with.cylinder.in.place.xlsx)
 [F2 & F4 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992468/F2.F4.-.incoming.wave.data.xlsx)
