@@ -62,7 +62,7 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 
 ### Test Case 008
 [Figure 1](https://user-images.githubusercontent.com/17456614/175948559-dfe7accb-9bf1-4555-9aba-0b7a19dd6e36.png)
-![CCP-WSI_Test_Case_008_Figure2a](https://user-images.githubusercontent.com/17456614/185802669-2292fe51-b5f2-4c1c-87cb-6647d996adfd.png)
+[CCP-WSI_Test_Case_008_Figure2a](https://user-images.githubusercontent.com/17456614/185802669-2292fe51-b5f2-4c1c-87cb-6647d996adfd.png)
 [CCP-WSI_Test_Case_008_Figure2b](https://user-images.githubusercontent.com/17456614/185802581-68c91302-bbd0-4fee-ad74-07588aeb3574.png)
 [CCP-WSI_Test_Case_008_Figure2c](https://user-images.githubusercontent.com/17456614/185802585-ddedff06-d64f-4e88-b851-9ebfdc741809.png)
 [CCP-WSI_Test_Case_008_Figure2d](https://user-images.githubusercontent.com/17456614/185802588-8c7363e7-2cf3-43fc-923e-683ca19e9ca0.png)
