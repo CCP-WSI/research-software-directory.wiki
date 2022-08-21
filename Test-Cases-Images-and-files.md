@@ -62,7 +62,15 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 
 ### Test Case 008
 [Figure 1](https://user-images.githubusercontent.com/17456614/175948559-dfe7accb-9bf1-4555-9aba-0b7a19dd6e36.png)
-[Figure 2](https://user-images.githubusercontent.com/17456614/175949382-ed1fe35b-2bb3-4a17-a1a3-fcdd64331e3f.png)
+[CCP-WSI_Test_Case_008_Figure2b](https://user-images.githubusercontent.com/17456614/185802581-68c91302-bbd0-4fee-ad74-07588aeb3574.png)
+[CCP-WSI_Test_Case_008_Figure2c](https://user-images.githubusercontent.com/17456614/185802585-ddedff06-d64f-4e88-b851-9ebfdc741809.png)
+[CCP-WSI_Test_Case_008_Figure2d](https://user-images.githubusercontent.com/17456614/185802588-8c7363e7-2cf3-43fc-923e-683ca19e9ca0.png)
+[CCP-WSI_Test_Case_008_Figure2e](https://user-images.githubusercontent.com/17456614/185802589-1fbc1d29-64df-4f10-834a-d7639df8200a.png)
+[CCP-WSI_Test_Case_008_Figure2f](https://user-images.githubusercontent.com/17456614/185802590-a37b35c5-6b8e-4924-b195-6bee69369a7c.png)
+[CCP-WSI_Test_Case_008_Figure2g](https://user-images.githubusercontent.com/17456614/185802594-56c25f00-b024-48ac-ac66-618fa2fd1844.png)
+[CCP-WSI_Test_Case_008_Figure2h](https://user-images.githubusercontent.com/17456614/185802596-bf91bf1d-832b-4891-8b62-c91a217d2786.png)
+[Figure 2i](https://user-images.githubusercontent.com/17456614/175949382-ed1fe35b-2bb3-4a17-a1a3-fcdd64331e3f.png)
+[CCP-WSI_Test_Case_008_Figure2j](https://user-images.githubusercontent.com/17456614/185802602-6e61d0d9-ca5a-49a9-9307-8847c30fa551.png)
 [Figure 3](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
 [Figure 4](https://user-images.githubusercontent.com/17456614/175949563-0568d131-e821-46ff-a4f3-0a0d5525dd7c.png)
 [Figure 5](https://user-images.githubusercontent.com/17456614/175949605-6cb44794-752b-4f08-860d-e907a759a8d8.png)
