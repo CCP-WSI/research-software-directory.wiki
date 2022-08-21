@@ -72,7 +72,7 @@ Figures 1 - 5 & 7 -8 are the same as Test Case 004
 [CCP-WSI_Test_Case_008_Figure2h](https://user-images.githubusercontent.com/17456614/185802596-bf91bf1d-832b-4891-8b62-c91a217d2786.png)
 [Figure 2i](https://user-images.githubusercontent.com/17456614/175949382-ed1fe35b-2bb3-4a17-a1a3-fcdd64331e3f.png)
 [CCP-WSI_Test_Case_008_Figure2j](https://user-images.githubusercontent.com/17456614/185802602-6e61d0d9-ca5a-49a9-9307-8847c30fa551.png)
-[Figure 3](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
+[Figure 3abc](https://user-images.githubusercontent.com/17456614/175949479-382e0f9a-97ad-4806-9685-568aae7c8614.png)
 [Figure 4](https://user-images.githubusercontent.com/17456614/175949563-0568d131-e821-46ff-a4f3-0a0d5525dd7c.png)
 [Figure 5](https://user-images.githubusercontent.com/17456614/175949605-6cb44794-752b-4f08-860d-e907a759a8d8.png)
 [F1 & F3 - incoming wave data.xlsx](https://github.com/CCP-WSI/research-software-directory/files/8992466/F1.F3.-.incoming.wave.data.xlsx)
