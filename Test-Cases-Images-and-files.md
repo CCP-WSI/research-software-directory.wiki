@@ -137,8 +137,10 @@ There isn't a Test Case 12.
 and definition of global coordinate system](https://user-images.githubusercontent.com/19359984/195042527-4811731a-1c7d-4347-a922-70ef7219e374.png)
 - [Figure 2: Membrane/support frame dimensions, details of support frame construction ](https://user-images.githubusercontent.com/19359984/195044259-33ea1b7f-98fa-419c-9ad9-3d765eca59bc.png)
 - [Figure 3: Additional positions (A) for deflection measurements](https://user-images.githubusercontent.com/19359984/195054701-06c34fc1-fa96-4f16-867c-41615018a82a.png)
-
-
-
-
+- [1BT4_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9756080/1BT4_empty.txt)
+- [1BT4_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9756082/1BT4_fronts.txt)
+- [2BT4_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9756086/2BT4_empty.txt)
+- [2BT4_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9756083/2BT4_fronts.txt)
+- [3BT4_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9756084/3BT4_empty.txt)
+- [3BT4_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9756085/3BT4_fronts.txt)
 
