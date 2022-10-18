@@ -144,3 +144,8 @@ and definition of global coordinate system](https://user-images.githubuserconten
 - [3BT4_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9756084/3BT4_empty.txt)
 - [3BT4_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9756085/3BT4_fronts.txt)
 
+### Test case 015
+- [Figure 1: COAST Laboratory Ocean Basin dimensions, experimental set-up and definition of global coordinate system](https://user-images.githubusercontent.com/19359984/196392580-4f5fce68-a47f-469d-ab20-e3bae6fb4801.png)
+- [Figure 2: Model dimensions, definition of body-fixed coordinate system and position of CoM and mooring fairleads (in body-fixed system)](https://user-images.githubusercontent.com/19359984/196393390-87166e8a-dc3e-4aa5-8596-30ebc60ddb91.png)
+- [FOWT1_FW1_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9808947/FOWT1_FW1_fronts.txt)
+- [FOWT1_FW2_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9808952/FOWT1_FW2_fronts.txt)
