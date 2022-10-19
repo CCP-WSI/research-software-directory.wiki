@@ -149,3 +149,6 @@ and definition of global coordinate system](https://user-images.githubuserconten
 - [Figure 2: Model dimensions, definition of body-fixed coordinate system and position of CoM and mooring fairleads (in body-fixed system)](https://user-images.githubusercontent.com/19359984/196393390-87166e8a-dc3e-4aa5-8596-30ebc60ddb91.png)
 - [FOWT1_FW1_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9808947/FOWT1_FW1_fronts.txt)
 - [FOWT1_FW2_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9808952/FOWT1_FW2_fronts.txt)
+- [FOWT1_FW1_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9822485/FOWT1_FW1_empty.txt)
+- [FOWT1_FW2_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9822487/FOWT1_FW2_empty.txt)
+
