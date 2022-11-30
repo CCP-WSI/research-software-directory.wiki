@@ -151,4 +151,5 @@ and definition of global coordinate system](https://user-images.githubuserconten
 - [FOWT1_FW2_fronts.txt](https://github.com/CCP-WSI/research-software-directory/files/9808952/FOWT1_FW2_fronts.txt)
 - [FOWT1_FW1_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9822485/FOWT1_FW1_empty.txt)
 - [FOWT1_FW2_empty.txt](https://github.com/CCP-WSI/research-software-directory/files/9822487/FOWT1_FW2_empty.txt)
+- [chainGeometry](https://user-images.githubusercontent.com/19359984/204834401-bd80098c-97cc-4296-81d8-c9410143a2e9.png)
 
