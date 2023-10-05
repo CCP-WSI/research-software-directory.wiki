@@ -2,6 +2,7 @@ Due to complications with how images are added to the catalogue framework, a tem
 
 ### Catalogue mock up home page ###
 [test-case-image](https://github.com/CCP-WSI/research-software-directory/assets/17456614/193736c8-3928-4325-8f68-b7b1c70d139a)
+[software-image][markus-spiske-hbb6GkG6p9M-unsplash](https://github.com/CCP-WSI/research-software-directory/assets/17456614/540d7ed2-a209-46f6-b0e2-26412e382bb5)
 
 ### Test Case 001
 [CCP-WSI_TestCase_001_benchmarks](https://user-images.githubusercontent.com/17456614/175944593-462574b3-9ca0-4ca1-8392-11fc6f9a175b.png)
