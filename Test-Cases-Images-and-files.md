@@ -6,6 +6,7 @@ Due to complications with how images are added to the catalogue framework, a tem
 [mockup-bar-plot](https://github.com/CCP-WSI/research-software-directory/assets/17456614/05c2bdf8-92ce-4cad-b8f4-dbdb005b22c1)
 [publications](https://github.com/CCP-WSI/research-software-directory/assets/17456614/22b8f06f-c3fb-41de-b17b-a38f69c461b9)
 [mockup-stats](https://github.com/CCP-WSI/research-software-directory/assets/17456614/a3563a88-7d8d-402c-9acb-e1a6c8ed61d6)
+[placeholder-image](https://github.com/CCP-WSI/research-software-directory/assets/17456614/99075980-7c28-4732-82b0-ebb85f0ff1e5)
 
 
 ### Test Case 001
