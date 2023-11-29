@@ -3,3 +3,4 @@
 ![apply-online-application-form-recruitment-concept-cropped](https://github.com/CCP-WSI/research-software-directory/assets/17456614/f00fd1a7-2abd-4405-a49c-a1de35bdfc67)
 ![catalogue-logo-placeholder](https://github.com/CCP-WSI/research-software-directory/assets/17456614/50835757-c831-4d3c-9b53-e1707f889cc4)
 ![search-catalogue-mockup](https://github.com/CCP-WSI/research-software-directory/assets/17456614/a9598e9a-8b55-4e37-9712-bc034fe31095)
+![search-catalogue-mockup-cropped](https://github.com/CCP-WSI/research-software-directory/assets/17456614/040cd69e-fa38-4aaf-8d06-a66beed6beb8)
