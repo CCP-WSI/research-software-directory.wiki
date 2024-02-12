@@ -4,3 +4,4 @@
 ![catalogue-logo-placeholder](https://github.com/CCP-WSI/research-software-directory/assets/17456614/50835757-c831-4d3c-9b53-e1707f889cc4)
 ![search-catalogue-mockup](https://github.com/CCP-WSI/research-software-directory/assets/17456614/a9598e9a-8b55-4e37-9712-bc034fe31095)
 ![search-catalogue-mockup-landscape](https://github.com/CCP-WSI/research-software-directory/assets/17456614/0720eef7-18e4-4362-9615-6c407a6c0dd1)
+![Coming soon unsplash image](https://github.com/CCP-WSI/research-software-directory/assets/17456614/f296c25c-a7e1-49de-93c5-881c7d122159)
