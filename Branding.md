@@ -7,3 +7,4 @@
 ![Coming soon unsplash image](https://github.com/CCP-WSI/research-software-directory/assets/17456614/f296c25c-a7e1-49de-93c5-881c7d122159)
 ![volunteer-2055010_1280](https://github.com/CCP-WSI/research-software-directory/assets/17456614/29330407-2460-49e5-9804-33fc83d0ad50)
 ![home-catalogue](https://github.com/CCP-WSI/research-software-directory/assets/17456614/807a9bdd-a201-4899-a1a7-1704e0da3209)
+![home-catalogue-landscape-text](https://github.com/CCP-WSI/research-software-directory/assets/17456614/5b6893ba-b5a2-4b14-8512-bad5f04bb82e)
