@@ -19,3 +19,4 @@
 ![YellowLogo_CATWSI](https://github.com/user-attachments/assets/4a8802ba-e777-418b-99d5-3771ec76b57f)
 ![YellowRingLogo_CATWSI](https://github.com/user-attachments/assets/20e0de46-9940-4702-b853-1c950963744e)
 ![GreenLogo_CATWSI_icon](https://github.com/user-attachments/assets/bab3a411-1ba5-44eb-a0cb-88e384075b91)
+![GreenLogo_icon_transparent](https://github.com/user-attachments/assets/d105f8f3-b01a-4db0-9814-a8c8f9969bfd)
