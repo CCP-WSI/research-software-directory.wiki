@@ -9,6 +9,7 @@
 ![home-catalogue-landscape-text](https://github.com/CCP-WSI/research-software-directory/assets/17456614/5b6893ba-b5a2-4b14-8512-bad5f04bb82e)
 ![LandscapeLogo_CATWSI](https://github.com/user-attachments/assets/d195e7d3-fac9-47b3-823c-c0c96c51d7bd)
 ![GreenLogo_CATWSI](https://github.com/user-attachments/assets/866354e8-9c0d-4390-98a6-00bf65a9e449)
+![GreenLogo_CATWSI_icon2](https://github.com/user-attachments/assets/df652fdd-922b-45e8-a46d-8465bd0f1277)
 ![GreenLogo_CATWSI_icon](https://github.com/user-attachments/assets/bab3a411-1ba5-44eb-a0cb-88e384075b91)
 ![GreenRingLogo_CATWSI](https://github.com/user-attachments/assets/e845e7de-672f-4aac-918d-a2be69ffcd4d)
 ![PurpleLogo_CATWSI](https://github.com/user-attachments/assets/a2db22c1-df9c-47cb-9b26-3164af8f08f1)
