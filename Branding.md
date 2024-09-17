@@ -20,5 +20,5 @@
 ![YellowRingLogo_CATWSI](https://github.com/user-attachments/assets/20e0de46-9940-4702-b853-1c950963744e)
 ![GreenLogo_CATWSI_icon](https://github.com/user-attachments/assets/bab3a411-1ba5-44eb-a0cb-88e384075b91)
 ![GreenLogo_icon_transparent](https://github.com/user-attachments/assets/d105f8f3-b01a-4db0-9814-a8c8f9969bfd)
-![BlueLogo_icon_transparent](https://github.com/user-attachments/assets/153b4490-5fd9-4036-bebb-af337646ed64)
-![YellowLogo_icon_transparent](https://github.com/user-attachments/assets/0145d9e9-de1d-4cbf-accc-1dcaad6d26d2)
+![BlueLogo_icon_transparent](https://github.com/user-attachments/assets/b198424a-25a5-4034-9c47-f39e0b3c156d)
+![YellowLogo_icon_transparent](https://github.com/user-attachments/assets/a063c2c3-7691-4020-a163-b15585c96d23)
