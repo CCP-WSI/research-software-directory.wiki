@@ -169,3 +169,10 @@ and definition of global coordinate system](https://user-images.githubuserconten
 - [1BT4_fronts_new.txt](https://github.com/CCP-WSI/research-software-directory/files/11223935/1BT4_fronts.txt)
 - [2BT4_fronts_new.txt](https://github.com/CCP-WSI/research-software-directory/files/11223936/2BT4_fronts.txt)
 - [3BT4_fronts_new.txt](https://github.com/CCP-WSI/research-software-directory/files/11223933/3BT4_fronts.txt)
+
+### Test Case 016
+There are no images in Test Case 16
+
+### Test Case 017
+[Figure1](https://github.com/user-attachments/assets/a2e8148a-ee68-49ef-92aa-9b1655db5e5c)
+[Figure2](https://github.com/user-attachments/assets/0ac8ba9d-d812-44cb-962e-861018617275)
