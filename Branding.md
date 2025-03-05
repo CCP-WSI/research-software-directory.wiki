@@ -34,6 +34,6 @@
 ![cosec-catalogue-logo-draft-no-text](https://github.com/user-attachments/assets/dd9de679-fd5b-4a2b-ae96-cbb7c2cfcac8)
 ![CCPi-logo-RGB](https://github.com/user-attachments/assets/4c5b22a5-5953-4205-8edd-be89d5e56c2c)
 ![ccp-nc](https://github.com/user-attachments/assets/0bb3aad3-23d4-46ef-913b-c90da4bab9b2)
-![biosim](https://github.com/user-attachments/assets/b88dec74-462e-42cc-be7c-079aba90e29a)
 ![CCP4](https://github.com/user-attachments/assets/041faa9f-3e6b-46a7-a87a-301a799a2cbf)
 ![ccpem](https://github.com/user-attachments/assets/1429bd42-9773-49b5-a82a-bffeddddf60e)
+![biosim](https://github.com/user-attachments/assets/058bec0b-764e-4848-a72e-8f4c8a4a6d93)
