@@ -37,3 +37,4 @@
 ![CCP4](https://github.com/user-attachments/assets/041faa9f-3e6b-46a7-a87a-301a799a2cbf)
 ![ccpem](https://github.com/user-attachments/assets/1429bd42-9773-49b5-a82a-bffeddddf60e)
 ![biosim](https://github.com/user-attachments/assets/058bec0b-764e-4848-a72e-8f4c8a4a6d93)
+[computational-science](https://github.com/user-attachments/assets/e81689d2-ae72-40f2-9218-ab948732e806)
