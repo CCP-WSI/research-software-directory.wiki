@@ -24,7 +24,6 @@
 ![YellowLogo_icon_transparent](https://github.com/user-attachments/assets/a063c2c3-7691-4020-a163-b15585c96d23)
 ![place-holder-text](https://github.com/user-attachments/assets/4f6cdeb0-8571-4a1d-a10d-b8e2034e6075)
 ![PortraitLogo_CATWSI](https://github.com/user-attachments/assets/e84b8b49-808b-4335-b4da-a16f86e510b4)
-![CCP-NTH](https://github.com/user-attachments/assets/0995553d-c4da-468d-81c2-11fe32bc898a)
 ![PortraitLogo_CATWSI-no-text](https://github.com/user-attachments/assets/32dd666b-3ba7-436a-877e-51f6afce7a6b)
 ![Cosec_Logo_RGB_no-text-small](https://github.com/user-attachments/assets/7a118e97-42cb-4619-8bf3-dad53a4e4dde)
 ![search-text](https://github.com/user-attachments/assets/c11f6cc5-a3a2-49eb-8d21-7b620c462e6e)
