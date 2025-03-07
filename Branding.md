@@ -47,4 +47,10 @@
 [searches](https://github.com/user-attachments/assets/99794e4e-b0d3-44bf-80b6-b3ee35cb89e0)
 [pubs](https://github.com/user-attachments/assets/56e12742-8dc2-4d08-9044-aeb4f8750290)
 [test-cases](https://github.com/user-attachments/assets/111e7e8d-df49-493c-9991-6b201896c0b8)
-![ccpem-sq](https://github.com/user-attachments/assets/6d4320e8-7537-4ec6-80b9-1e52d5fc7898)
+[ccpem-sq](https://github.com/user-attachments/assets/6d4320e8-7537-4ec6-80b9-1e52d5fc7898)
+[training-no-text](https://github.com/user-attachments/assets/ca6ff738-c59f-444b-a96b-d2d51ea0f5c5)
+[test-cases-no-text](https://github.com/user-attachments/assets/a5d3664d-174a-4bcf-bdfe-53a398fbf2af)
+[projects-no-text](https://github.com/user-attachments/assets/f9c07d53-eade-491c-8038-4c73ff8ecc91)
+[pubs-no-text](https://github.com/user-attachments/assets/fb90669d-18f9-488b-9a69-c00bd2ce4c01)
+[software-no-text](https://github.com/user-attachments/assets/4b6bbe95-d593-432c-a7ac-49840d870f2a)
+
