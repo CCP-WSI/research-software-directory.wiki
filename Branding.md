@@ -27,8 +27,6 @@
 ![PortraitLogo_CATWSI-no-text](https://github.com/user-attachments/assets/32dd666b-3ba7-436a-877e-51f6afce7a6b)
 ![Cosec_Logo_RGB_no-text-small](https://github.com/user-attachments/assets/7a118e97-42cb-4619-8bf3-dad53a4e4dde)
 ![search-text](https://github.com/user-attachments/assets/c11f6cc5-a3a2-49eb-8d21-7b620c462e6e)
-[stats](https://github.com/user-attachments/assets/91a37801-d1cb-4823-b056-2d3bdc8208ff)
-[stats2](https://github.com/user-attachments/assets/28289555-67b0-4361-844d-a6783e8378cc)
 ![cosec-catalogue-logo-landscape](https://github.com/user-attachments/assets/85a7c310-3f82-41d7-b4a0-91d8a230401f)
 ![cosec-catalogue-logo-draft-no-text](https://github.com/user-attachments/assets/dd9de679-fd5b-4a2b-ae96-cbb7c2cfcac8)
 ![CCPi-logo-RGB](https://github.com/user-attachments/assets/4c5b22a5-5953-4205-8edd-be89d5e56c2c)
